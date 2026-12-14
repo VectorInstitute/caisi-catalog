@@ -2,10 +2,10 @@
   "repos": {
     "xlang-ai/OSWorld": {
       "name": "osworld-verified",
-      "stars": 3291,
-      "forks": 579,
+      "stars": 3298,
+      "forks": 589,
       "watchers": 30,
-      "open_issues": 203,
+      "open_issues": 215,
       "views_total": 0,
       "views_unique": 0,
       "clones_total": 0,
@@ -13,10 +13,10 @@
     },
     "TIGER-AI-Lab/MMLU-Pro": {
       "name": "mmlu-pro",
-      "stars": 438,
+      "stars": 440,
       "forks": 59,
       "watchers": 10,
-      "open_issues": 15,
+      "open_issues": 16,
       "views_total": 0,
       "views_unique": 0,
       "clones_total": 0,
@@ -24,10 +24,10 @@
     },
     "UKGovernmentBEIS/inspect_evals": {
       "name": "uk-aisi-inspect-evals",
-      "stars": 774,
-      "forks": 511,
-      "watchers": 10,
-      "open_issues": 321,
+      "stars": 785,
+      "forks": 516,
+      "watchers": 11,
+      "open_issues": 344,
       "views_total": 0,
       "views_unique": 0,
       "clones_total": 0,
@@ -45,5 +45,5 @@
       "clones_unique": 0
     }
   },
-  "last_updated": "2026-12-07T12:13:18.539210+00:00"
+  "last_updated": "2026-12-14T12:16:19.106176+00:00"
 }
